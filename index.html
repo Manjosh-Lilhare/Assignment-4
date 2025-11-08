@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Laundry Services</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="nav">
+    <div class="nav__left">
+      <h1 class="logo">Logo</h1>
+    </div>
+
+    <nav class="nav__center">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact Us</a>
+    </nav>
+
+    <button class="btn btn--ghost">Manjosh</button>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="left-div">
+      <h1>Revitalize your clothes with experts</h1>
+      <h2>Laundry Services</h2>
+      <p>Premium care with affordability. Your clothes are handled with expert-level attention.</p>
+      <a href="#booking" class="btn">Book a Service Today</a>
+    </div>
+
+    <div class="right-div">
+      <img src="laundry.png" alt="Laundry">
+    </div>
+  </section>
+
+  <!-- Service Overview -->
+  <section class="kpis">
+    <div class="kpi"><span class="kpi__num">15+</span><span class="kpi__label">Laundry Services</span></div>
+    <div class="kpi"><span class="kpi__num">240+</span><span class="kpi__label">Happy Customers</span></div>
+    <div class="kpi"><span class="kpi__num">2+</span><span class="kpi__label">Years Experience</span></div>
+  </section>
+
+  <!-- Booking Services -->
+  <section id="booking" class="booking">
+    <!-- Left side: services list -->
+    <div class="booking__left">
+      <h3 id="services">Choose Services</h3>
+      <div id="servicesList" class="services"></div>
+      
+      <div class="hint">
+  <span class="hint-icon">&#9432;
+</span>
+  <span>Add items to the cart to book now.</span>
+</div>
+
+    </div>
+
+    <!-- Right side -->
+    <div class="booking__right">
+
+      <!-- Cart -->
+      <div class="cart">
+        <h4>Your Cart</h4>
+        <div id="cartItems" class="cart__items empty">No items added yet.</div>
+        <div class="cart__footer">
+          <span>Total:</span>
+          <span id="cartTotal">₹0</span>
+        </div>
+      </div>
+
+      <!-- Book Now Form -->
+      <div class="book">
+        <h4>Book Now</h4>
+        <form id="bookForm">
+          <div class="field">
+            <label>Full Name</label>
+            <input id="fullName" required/>
+          </div>
+          <div class="field">
+            <label>Email</label>
+            <input id="email" type="email" required/>
+          </div>
+          <div class="field">
+            <label>Phone</label>
+            <input id="phone" type="tel" required/>
+          </div>
+          <button type="submit" class="btn btn--full">Book Now</button>
+          <p id="bookMsg" class="msg"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quality Section -->
+  <section id="about" class="quality">
+    <h3>Why Choose Us</h3>
+
+    <div class="quality__grid">
+      <div class="qcard"><h5>Premium Services</h5><p>Top-level fabric treatment.</p></div>
+      <div class="qcard"><h5>Quick Support</h5><p>Always available for customers.</p></div>
+      <div class="qcard"><h5>Timely Delivery</h5><p>Your clothes always arrive on time.</p></div>
+      <div class="qcard"><h5>Affordable Prices</h5><p>Friendly pricing for everyone.</p></div>
+    </div>
+  </section>
+
+<!-- Newsletter Section (Styled Like Screenshot) -->
+<section class="newsletter-banner">
+  <div class="newsletter-inner">
+
+    <div class="news-left">
+      <h2>Subscribe to our<br>newsletter.</h2>
+    </div>
+
+    <div class="news-right">
+      <form id="newsForm" class="news-form">
+        <input type="text" id="newsName" placeholder="Full name" required>
+        
+        <input type="email" id="newsEmail" placeholder="Email" required>
+
+        <button type="submit" class="news-btn">Subscribe</button>
+      </form>
+
+      <p id="newsMsg" class="msg"></p>
+    </div>
+
+  </div>
+</section>
+
+
+
+  <!-- Footer Section -->
+<footer class="footer-new">
+  <div class="footer-container">
+
+    <!-- Logo + About -->
+    <div class="footer-col">
+      <h2 class="footer-logo">Logo</h2>
+      <h4>About us</h4>
+      <p>
+        Lorem Ipsum Dolor Sit Amet<br>
+        Consectetur. Sed At Congue.
+      </p>
+    </div>
+
+    <!-- Important Links -->
+    <div class="footer-col">
+      <h4>Important Links</h4>
+      <a href="#">About us</a>
+      <a href="#">Contact us</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of use</a>
+      <a href="#">Refund Policy</a>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <p>mail@site.com</p>
+      <p>+91 91234 56780</p>
+    </div>
+
+    <!-- Social Icons -->
+    <div class="footer-col">
+      <h4>Follow Us</h4>
+      <div class="footer-socials">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © <span id="year"></span> Laundry Service. All Rights Reserved.
+  </div>
+</footer>
+
+<!-- Font Awesome for icons -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/js/all.min.js"></script>
+
+  <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script>
+    emailjs.init({publicKey:'YOUR_PUBLIC_KEY'});
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>
